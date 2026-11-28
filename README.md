@@ -32,7 +32,7 @@ Performance on the 774-message test set:
 
 | Metric | SVM | DistilBERT |
 |---|---:|---:|
-| Accuracy | 98.84% | **99.10%** |
+| Accuracy | 98.84% | **99.80%** |
 | Macro-F1 | 97.29% | **97.87%** |
 
 ## How to Run
@@ -42,4 +42,5 @@ Performance on the 774-message test set:
 4. Run `ScamSense_Model_Demo.ipynb` to classify messages using saved models.
 5. Run `ScamSense_Analysis.ipynb` to compare results and analyze classification errors.
 
-**Tools:** Python, pandas, scikit-learn, PyTorch, Hugging Face Transformers, and Google Colab.
+## Note 
+Some large files, including trained model weights and generated results, were not included in this repository due to GitHub's file size limits. The repository contains the notebooks and essential datasets, while the remaining files are stored in Google Drive.
