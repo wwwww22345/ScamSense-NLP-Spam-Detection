@@ -6,7 +6,7 @@ ScamSense is an NLP project that compares **TF-IDF + Linear SVM** and **DistilBE
 ## Team Members and Their Roles
 
 - **Tayma Aldobas:** Dataset preparation and SVM model
-- **Nora Faisal Alqahtani:** Leader, DistilBERT model and interactive demo
+- **Nora Faisal Alqahtani:** Team Leader, DistilBERT model and interactive demo
 - **Wejdan Kadhem:** Model comparison and error analysis
 
 ## Dataset
@@ -147,7 +147,7 @@ The notebooks use the provided datasets and supporting files.
 
 Training DistilBERT is more efficient with GPU acceleration.
 
-## Sources and Credits
+## Sources
 
 - [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection)
 - [DistilBERT Pretrained Model](https://huggingface.co/distilbert/distilbert-base-uncased)
