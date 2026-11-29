@@ -6,19 +6,8 @@ ScamSense is an NLP project that compares **TF-IDF + Linear SVM** and **DistilBE
 ## Team Members and Their Roles
 
 - **Tayma Aldobas:** Dataset preparation and SVM model
-- **Nora Faisal Alqahtani:** DistilBERT model and interactive demo
+- **Nora Faisal Alqahtani:** Leader, DistilBERT model and interactive demo
 - **Wejdan Kadhem:** Model comparison and error analysis
-
-## Project Notebooks
-
-The project consists of four separate Jupyter notebooks:
-
-| Notebook | Purpose |
-|---|---|
-| `ScamSense_SVM.ipynb` | Data preprocessing, TF-IDF + Linear SVM training, and evaluation |
-| `ScamSense_DistilBERT.ipynb` | DistilBERT fine-tuning and evaluation |
-| `ScamSense_Analysis.ipynb` | Model comparison, manipulation categories, and error analysis |
-| `ScamSense_Model_Demo.ipynb` | Interactive SMS classification using both trained models |
 
 ## Dataset
 
@@ -92,6 +81,13 @@ ScamSense-NLP-Spam-Detection/
 ```
 
 The `Notebooks` folder contains the implementation, training, evaluation, analysis, and interactive demonstration code.
+
+| Notebook | Purpose |
+|---|---|
+| `ScamSense_SVM.ipynb` | Data preprocessing, TF-IDF + Linear SVM training, and evaluation |
+| `ScamSense_DistilBERT.ipynb` | DistilBERT fine-tuning and evaluation |
+| `ScamSense_Analysis.ipynb` | Model comparison, manipulation categories, and error analysis |
+| `ScamSense_Model_Demo.ipynb` | Interactive SMS classification using both trained models |
 
 ## Requirements and Package Versions
 
