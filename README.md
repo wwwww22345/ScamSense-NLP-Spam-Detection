@@ -32,8 +32,15 @@ Performance on the 774-message test set:
 
 | Metric | SVM | DistilBERT |
 |---|---:|---:|
-| Accuracy | 98.84% | **99.80%** |
-| Macro-F1 | 97.29% | **97.87%** |
+| Accuracy | 98.84% | 99.10% |
+| Macro-F1 | 97.29% | 97.87% |
+
+Performance on 167 manually annotated messages containing selected manipulative-language patterns:
+
+| Metric | SVM | DistilBERT |
+|---|---:|---:|
+| Accuracy | 97.60% | 98.20% |
+| Macro-F1 | 97.53% | 98.15% |
 
 ## How to Run
 1. Open the notebooks in **Google Colab**.
